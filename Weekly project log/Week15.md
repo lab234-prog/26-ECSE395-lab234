@@ -7,3 +7,4 @@
 4. Final Presentation 12/4/2026
 5. Disassembled components and returned to the lab 12/4/2026
 6. CATME peer survey completed 12/4/2026
+7. Filled out course evaluation 12/4/2026
